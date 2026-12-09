@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0d9;
+}
+
+/* Header */
+header {
+    background-color: #642d16;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #ffcc66;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Home */
+.home {
+    background: linear-gradient(#0006, #0006),
+    url("https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=1400");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.home h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #e67e22;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #702b13;
+    margin-bottom: 30px;
+}
+
+/* Different Background Colors */
+#about {
+    background-color: #ffe8c2;
+}
+
+#biryanis {
+    background-color: #fff3df;
+}
+
+#food {
+    background-color: #f9dfc1;
+}
+
+#starters {
+    background-color: #fff0d9;
+}
+
+#contact {
+    background-color: #ffe3bd;
+}
+
+/* Food Cards Side By Side */
+.food-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food {
+    width: 230px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #bba58c;
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-8px);
+}
+
+.food img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food h3 {
+    color: #702b13;
+    margin: 12px 0;
+}
+
+.food p {
+    color: #d35400;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Buttons */
+button {
+    background-color: #a63d20;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e67e22;
+}
+
+/* Contact Form */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #642d16;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .food {
+        width: 90%;
+    }
+
+    .home h2 {
+        font-size: 30px;
+    }
+}
+
